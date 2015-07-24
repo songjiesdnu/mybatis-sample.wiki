@@ -1,7 +1,7 @@
-+[简介](introduction of the sample)
+* [简介](introduction of the sample)
 
-+背景
+* 背景
 
-+[历史](history)
+* [历史](history)
 
-+[test](test)
+* [test](test)
