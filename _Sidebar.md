@@ -1,5 +1,7 @@
-+[简介](introduction/introduction.md)
++[简介](introduction)
 
 +背景
 
-+[历史](background/history.md)
++[历史](history)
+
++[test](test)
