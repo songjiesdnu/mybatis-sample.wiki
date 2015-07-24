@@ -1,4 +1,4 @@
-+[简介](introduction)
++[简介](introduction of the sample)
 
 +背景
 
